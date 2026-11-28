@@ -1,0 +1,16 @@
+<svg width="128" height="128" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Helioforge</title>
+  <desc id="desc">Solar aperture around a forged hexagonal core.</desc>
+  <rect width="64" height="64" rx="16" fill="#0B0C0E"/>
+  <g transform="translate(32 32)" fill="#F3EEE4">
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(45)"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(90)"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(135)"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(180)"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(225)"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(270)"/>
+    <rect x="-2.15" y="-26.5" width="4.3" height="10.4" rx="2.15" transform="rotate(315)"/>
+  </g>
+  <polygon fill="#E8A317" points="32,22.2 40.5,27.1 40.5,36.9 32,41.8 23.5,36.9 23.5,27.1"/>
+</svg>
