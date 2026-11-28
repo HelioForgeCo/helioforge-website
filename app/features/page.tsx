@@ -24,7 +24,7 @@ import { signUpUrl } from "@/lib/site";
 export const metadata = pageMetadata({
   title: "Features",
   description:
-    "Six storefront themes, English and Urdu with RTL, cash on delivery, bank transfer and QR with a WhatsApp payments bot, orders and returns, Markaz dropshipping, SEO and Meta Pixel.",
+    "Six storefront themes, English and Urdu with RTL, cash on delivery, bank transfer and QR with a WhatsApp payments bot, orders and returns, dropshipping from suppliers, SEO and Meta Pixel.",
   path: "/features",
 });
 
@@ -100,8 +100,8 @@ const sections: {
     features: [
       {
         icon: Boxes,
-        title: "Markaz product import",
-        body: "Bring in products from Markaz with their images and details, then set your own prices and write your own descriptions.",
+        title: "Supplier product import",
+        body: "Bring in products from your dropshipping supplier with their images and details, then set your own prices and write your own descriptions.",
       },
       {
         icon: Truck,

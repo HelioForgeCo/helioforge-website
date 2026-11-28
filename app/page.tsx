@@ -50,7 +50,7 @@ const pillars = [
   },
   {
     icon: Boxes,
-    title: "Dropship from Markaz",
+    title: "Dropship from suppliers",
     body: "Import supplier products in a few clicks and send supplier orders straight from the order screen.",
     href: "/features#sourcing",
   },
@@ -70,7 +70,7 @@ const steps = [
   },
   {
     title: "Add your products",
-    body: "Upload your catalogue or import from Markaz. Write it once; publish it in English and Urdu.",
+    body: "Upload your catalogue or import from a supplier. Write it once; publish it in English and Urdu.",
   },
   {
     title: "Take orders your way",
@@ -140,7 +140,7 @@ export default function HomePage() {
               <Languages size={18} aria-hidden="true" /> English + اردو
             </li>
             <li>
-              <Boxes size={18} aria-hidden="true" /> Markaz dropshipping
+              <Boxes size={18} aria-hidden="true" /> Dropshipping
             </li>
             <li>
               <BarChart3 size={18} aria-hidden="true" /> Google-ready SEO

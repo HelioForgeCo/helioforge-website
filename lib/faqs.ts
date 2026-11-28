@@ -51,7 +51,7 @@ export const faqs: Faq[] = [
     topic: "Store",
     question: "I don't keep stock. Can I dropship?",
     answer:
-      "Yes. You can import products from Markaz into your catalogue, set your own prices, and send supplier orders from the order screen when a customer buys. Your supplier's own terms still apply to those orders.",
+      "Yes. You can import products from a dropshipping supplier into your catalogue, set your own prices, and send supplier orders from the order screen when a customer buys. Your supplier's own terms still apply to those orders.",
   },
   {
     topic: "Account",

@@ -15,7 +15,7 @@ export const site = {
   legalName: "Helioforge Commerce",
   tagline: "Ecommerce for Pakistan's physical-goods brands",
   description:
-    "Launch a bilingual online store free. Cash on delivery, bank transfer and QR payments verified on WhatsApp, order management and Markaz dropshipping. Pay 5% only on delivered and paid merchandise.",
+    "Launch a bilingual online store free. Cash on delivery, bank transfer and QR payments verified on WhatsApp, order management and dropshipping. Pay 5% only on delivered and paid merchandise.",
   origin: origin(process.env.NEXT_PUBLIC_SITE_ORIGIN, "https://helioforge.co"),
   consoleOrigin: origin(process.env.NEXT_PUBLIC_CONSOLE_ORIGIN, "https://app.helioforge.co"),
   email: process.env.NEXT_PUBLIC_CONTACT_EMAIL?.trim() || "hello@helioforge.co",

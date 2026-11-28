@@ -49,7 +49,7 @@ export const terms: Policy = {
       id: "services",
       heading: "What we provide",
       blocks: [
-        "Helioforge provides software that lets you build an online store, list products, receive and manage orders, record payments, and connect tools such as Google Search Console, Meta Pixel, WhatsApp and Markaz.",
+        "Helioforge provides software that lets you build an online store, list products, receive and manage orders, record payments, and connect tools such as Google Search Console, Meta Pixel, WhatsApp and supplier catalogues.",
         "We are a technology provider. We are not the seller of your products, a courier, a bank or a payment service provider. Contracts for the sale of goods are between you and your customers.",
         "Helioforge is under active development. We add, change and occasionally remove features. If we remove a feature that materially reduces what a paying merchant can do, we will give reasonable notice where we can.",
       ],
@@ -65,7 +65,7 @@ export const terms: Policy = {
       id: "third-parties",
       heading: "Third-party services",
       blocks: [
-        "Some features depend on services we do not control, such as WhatsApp (Meta), Google, Markaz, couriers, domain registrars, email providers and AI model providers. Your use of those services is also governed by their own terms. We are not responsible for their availability, pricing or decisions, but we will try to tell you promptly when an outage affects your store.",
+        "Some features depend on services we do not control, such as WhatsApp (Meta), Google, dropshipping suppliers, couriers, domain registrars, email providers and AI model providers. Your use of those services is also governed by their own terms. We are not responsible for their availability, pricing or decisions, but we will try to tell you promptly when an outage affects your store.",
       ],
     },
     {

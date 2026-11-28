@@ -22,7 +22,12 @@ const cardSpecs: CardSpec[] = [
   { kicker: "New arrival", title: "Lawn kurta", detail: "Rs 3,200 · 12 in stock", tone: "swatch" },
   { kicker: "Cash on delivery", title: "Rs 12,400", detail: "Collected today", tone: "charcoal" },
   { kicker: "Storefront", title: "English + اردو", detail: "Right-to-left ready", tone: "yellow" },
-  { kicker: "Markaz import", title: "48 products", detail: "Synced to your store", tone: "green" },
+  {
+    kicker: "Supplier import",
+    title: "48 products",
+    detail: "Synced to your store",
+    tone: "green",
+  },
 ];
 
 const CARD_W = 512;

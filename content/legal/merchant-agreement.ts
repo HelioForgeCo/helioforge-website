@@ -65,7 +65,7 @@ export const merchantAgreement: Policy = {
       id: "dropship",
       heading: "Dropshipping and suppliers",
       blocks: [
-        "If you import products from Markaz or another supplier, you remain the seller to your customer. You must check imported listings for accuracy, and you are responsible for orders you place with suppliers, including paying them on their terms. Helioforge passes order information to the supplier at your instruction and is not responsible for the supplier's stock, quality, pricing or delivery.",
+        "If you import products from a supplier, you remain the seller to your customer. You must check imported listings for accuracy, and you are responsible for orders you place with suppliers, including paying them on their terms. Helioforge passes order information to the supplier at your instruction and is not responsible for the supplier's stock, quality, pricing or delivery.",
       ],
     },
     {

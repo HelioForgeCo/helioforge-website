@@ -83,7 +83,7 @@ export default function PricingPage() {
                       "Cash on delivery, bank transfer and QR",
                       "WhatsApp payments assistant",
                       "Orders, fulfilment and returns",
-                      "Markaz import and supplier orders",
+                      "Supplier import and supplier orders",
                       "SEO, product feeds and Meta Pixel",
                       "AI SEO help",
                       "Staff roles and multiple stores",
@@ -114,7 +114,7 @@ export default function PricingPage() {
               </div>
               <p className="notice">
                 Third-party costs are separate and paid to those providers directly: your courier,
-                your bank, your domain registration, and any Markaz or supplier charges.
+                your bank, your domain registration, and any supplier charges.
               </p>
             </div>
           </div>

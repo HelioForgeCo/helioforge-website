@@ -21,10 +21,10 @@ const steps = [
   },
   {
     title: "Add your products",
-    body: "Create products with photos, variants and stock, or import a range from Markaz in a few clicks. Add Urdu names and descriptions so your store reads naturally in both languages.",
+    body: "Create products with photos, variants and stock, or import a range from your dropshipping supplier in a few clicks. Add Urdu names and descriptions so your store reads naturally in both languages.",
     points: [
       "Variants for sizes and colours",
-      "Markaz import for dropshipping",
+      "Supplier import for dropshipping",
       "AI help drafting SEO titles and descriptions",
     ],
   },

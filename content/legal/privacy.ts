@@ -72,7 +72,7 @@ export const privacy: Policy = {
         {
           list: [
             "service providers who help us run Helioforge — cloud hosting, databases, email delivery, WhatsApp Business messaging (Meta), error monitoring and AI model providers — under contracts that require them to protect it;",
-            "services you choose to connect, such as Google Search Console, Meta Pixel, Markaz, couriers or a domain provider, which receive the data needed for that connection;",
+            "services you choose to connect, such as Google Search Console, Meta Pixel, a dropshipping supplier, couriers or a domain provider, which receive the data needed for that connection;",
             "professional advisers, such as lawyers and accountants, where needed;",
             "authorities, when the law requires it or to protect the rights, property or safety of our users or the public;",
             "a buyer or successor if our business is sold or reorganised, who must keep this policy's protections in place.",
