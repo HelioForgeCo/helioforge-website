@@ -9,7 +9,7 @@ const HeroCanvas = dynamic(() => import("./hero-canvas"), { ssr: false, loading:
 function supportsWebGL() {
   try {
     const canvas = document.createElement("canvas");
-    return Boolean(canvas.getContext("webgl2") ?? canvas.getContext("webgl"));
+    return Boolean(canvas.getContext("webgl2"));
   } catch {
     return false;
   }
@@ -38,7 +38,8 @@ export function HeroVisual() {
       if (timer !== undefined) window.clearTimeout(timer);
     };
     const start = () => {
-      if (motion.matches || savesData() || !supportsWebGL()) return;
+      if (motion.matches || savesData() || !("IntersectionObserver" in window) || !supportsWebGL())
+        return;
       // Load the scene only once the hero is on screen and the page has gone idle,
       // so the static poster stays the first paint and the 3D chunk never blocks it.
       observer = new IntersectionObserver(

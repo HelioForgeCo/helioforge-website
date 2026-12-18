@@ -66,7 +66,7 @@ const pillars = [
 const steps = [
   {
     title: "Create your store",
-    body: "Sign up, choose a theme and add your logo. Go live on your store's web address, then connect your own domain when you're ready.",
+    body: "Choose your store address, verify your email and pick a theme. You can connect your own domain later.",
   },
   {
     title: "Add your products",
@@ -74,11 +74,11 @@ const steps = [
   },
   {
     title: "Take orders your way",
-    body: "Offer cash on delivery, bank transfer or QR. Confirm, pack and ship from a single queue.",
+    body: "Set up payments and delivery, then submit your store for review. Once approved, share your link and start taking orders.",
   },
   {
     title: "Pay only on success",
-    body: "Each month you get a statement: 5% of merchandise that was delivered and paid. Nothing else.",
+    body: "Your monthly statement shows a 5% commission on delivered, paid merchandise. Shipping and tax are excluded.",
   },
 ];
 
@@ -95,14 +95,11 @@ export default function HomePage() {
                 {site.tagline}
               </p>
               <h1 id="hero-title" className="hero__title">
-                Launch your store free<span className="hero__stop">.</span>{" "}
-                <span className="hero__accent">
-                  Pay only when orders are delivered and&nbsp;paid
-                </span>
+                Start selling in <span className="hero__accent">English and Urdu.</span>
               </h1>
               <p className="hero__lede">
-                Helioforge gives you a bilingual storefront, cash on delivery, bank and QR payments
-                checked on WhatsApp, and one console for every order — built for how Pakistan shops.
+                Open your online store for free. Take cash on delivery, accept bank and QR payments,
+                and review WhatsApp payment proofs alongside each order.
               </p>
               <div className="hero__actions">
                 <a href={signUpUrl} className="btn btn--primary btn--lg">
@@ -116,7 +113,7 @@ export default function HomePage() {
               <ul className="hero__facts" aria-label="Plan highlights">
                 <li>No setup fee</li>
                 <li>No monthly fee</li>
-                <li>5% only on delivered and paid orders</li>
+                <li>5% only on delivered and paid merchandise</li>
               </ul>
             </div>
             <HeroVisual />
@@ -137,7 +134,10 @@ export default function HomePage() {
               <MessageCircle size={18} aria-hidden="true" /> WhatsApp payment proofs
             </li>
             <li>
-              <Languages size={18} aria-hidden="true" /> English + اردو
+              <Languages size={18} aria-hidden="true" /> English +{" "}
+              <span lang="ur" dir="rtl">
+                اردو
+              </span>
             </li>
             <li>
               <Boxes size={18} aria-hidden="true" /> Dropshipping

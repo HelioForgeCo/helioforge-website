@@ -77,13 +77,21 @@ export function SiteHeader() {
           <ul>
             {primaryNav.map((item) => (
               <li key={item.href}>
-                <Link href={item.href} aria-current={isCurrent(item.href) ? "page" : undefined}>
+                <Link
+                  onClick={() => setOpen(false)}
+                  href={item.href}
+                  aria-current={isCurrent(item.href) ? "page" : undefined}
+                >
                   {item.label}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/contact" aria-current={isCurrent("/contact") ? "page" : undefined}>
+              <Link
+                onClick={() => setOpen(false)}
+                href="/contact"
+                aria-current={isCurrent("/contact") ? "page" : undefined}
+              >
                 Contact
               </Link>
             </li>

@@ -3,15 +3,13 @@
 import { usePathname } from "next/navigation";
 import { useEffect } from "react";
 
-// Adds .is-visible to .reveal elements as they scroll in. CSS only hides them while
-// html[data-motion="on"], which the head script sets when motion is allowed.
+// Trigger entrance animations on scroll. Content is always visible without hydration.
 export function RevealObserver() {
   const pathname = usePathname();
 
   useEffect(() => {
     const elements = Array.from(document.querySelectorAll<HTMLElement>(".reveal:not(.is-visible)"));
     if (!("IntersectionObserver" in window)) {
-      elements.forEach((element) => element.classList.add("is-visible"));
       return;
     }
     const observer = new IntersectionObserver(
@@ -22,9 +20,11 @@ export function RevealObserver() {
           observer.unobserve(entry.target);
         }
       },
-      { rootMargin: "0px 0px -8% 0px", threshold: 0.08 },
+      { rootMargin: "0px 0px 80px 0px" },
     );
-    elements.forEach((element) => observer.observe(element));
+    elements
+      .filter((element) => element.getBoundingClientRect().top >= window.innerHeight)
+      .forEach((element) => observer.observe(element));
     return () => observer.disconnect();
   }, [pathname]);
 

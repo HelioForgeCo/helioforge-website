@@ -134,7 +134,7 @@ export const terms: Policy = {
       id: "law",
       heading: "Governing law and disputes",
       blocks: [
-        "These Terms are governed by the laws of the Islamic Republic of Pakistan. Before starting any formal proceedings, both sides agree to try to settle a dispute in good faith by email and, if needed, a meeting, for at least 30 days. If it is not resolved, the courts at [COURT CITY — placeholder, to be confirmed], Pakistan, will have exclusive jurisdiction.",
+        "These Terms are governed by the laws of the Islamic Republic of Pakistan. Before starting any formal proceedings, both sides agree to try to settle a dispute in good faith by email and, if needed, a meeting, for at least 30 days. The court venue for unresolved disputes is still under review.",
       ],
     },
     {

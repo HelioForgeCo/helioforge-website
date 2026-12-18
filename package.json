@@ -15,7 +15,8 @@
     "format": "prettier . --write",
     "format:check": "prettier . --check",
     "typecheck": "tsc --noEmit",
-    "check": "pnpm lint && pnpm format:check && pnpm typecheck && pnpm build"
+    "test": "node --experimental-strip-types --test tests/*.test.mjs",
+    "check": "pnpm test && pnpm lint && pnpm format:check && pnpm typecheck && pnpm build"
   },
   "dependencies": {
     "@react-three/fiber": "^9.8.2",

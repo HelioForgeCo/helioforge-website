@@ -61,8 +61,8 @@ request. Pass the variables above as `--build-arg`.
 
 - Pages: `app/` (home, features, pricing, how it works, FAQ, about, contact, legal).
 - Policies: `content/legal/*.ts`, each with a `version` and `effectiveDate`. Every policy page
-  shows a notice that it must be reviewed by a lawyer; the Terms contain a court-city
-  placeholder to fill in.
+  is labeled as a draft. Confirm the court venue in the Terms and obtain legal approval
+  before publishing final policies and effective dates.
 - FAQ: `lib/faqs.ts` (also emitted as FAQPage structured data).
 - Brand: the original sun-and-hexagon mark in `public/brand/`, yellow `#F4CE38` with charcoal
   `#22211C` text on it, warm neutrals, Plus Jakarta Sans.

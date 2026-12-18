@@ -23,7 +23,7 @@ export default function LegalIndexPage() {
       <PageIntro
         eyebrow="Legal"
         title="Our policies, in plain English"
-        lede="The agreements that apply when you use Helioforge, written to be read. If anything is unclear, ask us before you sign up."
+        lede="These policies are drafts awaiting legal review. If anything is unclear, ask us before you sign up."
       />
       <div className="container">
         <ul className="policy-index" style={{ listStyle: "none", margin: 0 }}>

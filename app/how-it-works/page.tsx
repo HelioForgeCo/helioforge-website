@@ -12,7 +12,7 @@ export const metadata = pageMetadata({
 const steps = [
   {
     title: "Create your account and store",
-    body: "Sign up with your email and phone number, name your store and pick one of six themes. Add your logo, colours and the pages shoppers expect: about, contact, returns and delivery.",
+    body: "Enter your name, store name, store address, email and password. Verify your email, then choose a theme and add your logo, colours and store policies.",
     points: [
       "Free — no card required",
       "Guided onboarding checklist in the console",
@@ -39,7 +39,7 @@ const steps = [
   },
   {
     title: "Launch and grow",
-    body: "Share your store link on Instagram, Facebook, TikTok and WhatsApp. Verify your store with Google Search Console, connect Meta Pixel, and submit your product feed to reach shoppers who are searching.",
+    body: "Submit your store for review. Once approved, share your link on Instagram, Facebook, TikTok and WhatsApp. Verify your store with Google Search Console, connect Meta Pixel, and submit your product feed to reach shoppers who are searching.",
     points: [
       "Sitemap and structured data for every store",
       "Meta Pixel and product feed",
@@ -78,7 +78,7 @@ export default function HowItWorksPage() {
       <PageIntro
         eyebrow="How it works"
         title="From sign-up to your first delivered order"
-        lede="Most merchants can open a store in an afternoon. Here is what happens at each step, and what Helioforge does for you along the way."
+        lede="Set up your store, submit it for review and manage your first orders from one console."
       >
         <a href={signUpUrl} className="btn btn--primary btn--lg">
           Start your store free

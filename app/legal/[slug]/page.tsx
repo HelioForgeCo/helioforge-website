@@ -49,15 +49,14 @@ export default async function PolicyPage({ params }: { params: Params }) {
           <p className="lede">{policy.summary}</p>
           <p className="legal-meta">
             <span>Version {policy.version}</span>
-            <span>Effective {longDate.format(new Date(policy.effectiveDate))}</span>
-            <span>Applies to merchants and visitors in Pakistan</span>
+            <span>Draft dated {longDate.format(new Date(policy.effectiveDate))}</span>
+            <span>For merchants and visitors in Pakistan</span>
           </p>
           <aside className="review-note" aria-label="Draft notice">
             <Scale size={20} aria-hidden="true" />
             <p>
-              <strong>Draft for legal review.</strong> This policy is written in plain English for a
-              Pakistan-based business and should be reviewed by a qualified lawyer before it is
-              relied on.
+              <strong>Draft for legal review.</strong> This policy is awaiting legal review and may
+              change.
             </p>
           </aside>
         </div>

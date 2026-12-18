@@ -190,7 +190,7 @@ main:focus {
 }
 
 .btn--sm {
-  min-height: 42px;
+  min-height: 44px;
   padding: 0 18px;
   font-size: 0.92rem;
 }
@@ -391,7 +391,8 @@ main:focus {
 .mobile-menu {
   border-top: 1px solid var(--line);
   padding: 12px var(--gutter) 24px;
-  max-height: calc(100dvh - var(--header-h));
+  max-height: calc(100dvh - var(--header-h) - 1px);
+  overscroll-behavior: contain;
   overflow-y: auto;
 }
 
@@ -416,6 +417,25 @@ main:focus {
   display: grid;
   gap: 10px;
   margin-top: 20px;
+}
+
+@media (min-width: 360px) and (max-width: 959px) {
+  .site-header__bar {
+    gap: 12px;
+  }
+  .site-header__actions {
+    display: flex;
+    margin-inline-start: auto;
+  }
+  .menu-toggle {
+    margin-left: 0;
+  }
+}
+
+@media (min-width: 360px) and (max-width: 539px) {
+  .site-header__actions .btn {
+    display: none;
+  }
 }
 
 @media (min-width: 960px) {
@@ -515,7 +535,8 @@ main:focus {
   gap: 8px;
   max-width: 1220px;
   margin-inline: auto;
-  padding: 44px var(--gutter) 8px;
+  padding: clamp(28px, 6vw, 44px) var(--gutter) 8px;
+  grid-template-columns: minmax(0, 1fr);
 }
 
 .hero__eyebrow {
@@ -568,7 +589,8 @@ main:focus {
 
 .hero__title {
   margin-top: 22px;
-  font-size: clamp(2.35rem, 1.3rem + 4.6vw, 4.6rem);
+  max-width: 15ch;
+  font-size: clamp(2.25rem, 1.3rem + 4.6vw, 4.6rem);
   line-height: 1.03;
   letter-spacing: -0.045em;
   font-weight: 800;
@@ -576,11 +598,6 @@ main:focus {
 
 .hero__accent {
   color: var(--accent);
-}
-
-/* Plus Jakarta's heavy full stop is wide; pull it in so it reads as punctuation. */
-.hero__stop {
-  margin-inline-start: -0.12em;
 }
 
 .hero__lede {
@@ -626,6 +643,20 @@ main:focus {
 }
 
 @media (max-width: 479px) {
+  .hero__actions {
+    margin-top: 22px;
+    gap: 10px;
+  }
+  .hero__facts {
+    margin-top: 20px;
+    gap: 8px 16px;
+  }
+  .hero__facts li::before {
+    flex: none;
+  }
+  .btn--lg {
+    padding: 10px 16px;
+  }
   .hero__actions .btn {
     width: 100%;
   }
@@ -658,8 +689,8 @@ main:focus {
 
 @media (min-width: 1024px) {
   .hero-visual {
-    height: 600px;
-    margin-inline: 0 -40px;
+    height: clamp(460px, 64svh, 600px);
+    margin-inline: 0 -24px;
   }
 }
 
@@ -2082,13 +2113,26 @@ main:focus {
   flex: 1;
   min-width: 0;
   min-height: 50px;
-  padding: 0 14px 0 8px;
+  padding: 0 14px;
   border: 0;
   background: transparent;
   font: inherit;
   font-weight: 700;
   font-size: 1.1rem;
   color: var(--ink);
+}
+
+.field__control span + input {
+  padding-inline-start: 8px;
+}
+
+.field__control:has([aria-invalid="true"]) {
+  border-color: #a02a23;
+}
+
+.field__error {
+  color: #a02a23;
+  font-size: 0.9rem;
 }
 
 .field__control input:focus {
@@ -2144,6 +2188,8 @@ main:focus {
 }
 
 .calc__rows dd {
+  overflow-wrap: anywhere;
+  font-variant-numeric: tabular-nums;
   margin: 0;
   font-weight: 750;
   text-align: right;
@@ -2553,16 +2599,15 @@ main:focus {
   justify-content: center;
 }
 
-/* Scroll reveal: only hidden when the head script confirmed motion is welcome. */
-
-html[data-motion="on"] .reveal:not(.is-visible) {
-  opacity: 0;
-  translate: 0 22px;
-}
+/* Content remains readable even if JavaScript fails after the head script. */
 
 /* translate (not transform) so hover lifts on revealed cards keep working. */
 html[data-motion="on"] .reveal.is-visible {
-  animation: reveal 0.75s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms) both;
+  animation: reveal 0.48s cubic-bezier(0.2, 0.7, 0.2, 1) var(--reveal-delay, 0ms) both;
+}
+
+html[data-motion="on"] .reveal:is(:focus-within, :target) {
+  animation: none;
 }
 
 @keyframes reveal {
@@ -2587,6 +2632,9 @@ html[data-motion="on"] .reveal.is-visible {
 }
 
 @media print {
+  html[data-motion="on"] .reveal.is-visible {
+    animation: none;
+  }
   .site-header,
   .site-footer,
   .cta-band,
